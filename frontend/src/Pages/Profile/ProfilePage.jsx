@@ -40,7 +40,7 @@ export const ProfilePage = () => {
                          <Avatar src={user.avatar}></Avatar>
                          <Text> {user.name} </Text>
                          <Text> {user.email} </Text>
-                         <Text> {Date(user.createdAt).toLocaleString()} </Text>               
+                         <Text> {new Date(user.createdAt).toLocaleString()} </Text>               
                     </Stack>
                </Container>
           </div>)
